@@ -1,0 +1,9 @@
+ipython
+jupyterlab
+matplotlib>=3.7,<3.11
+numpy
+pandas
+requests
+scikit-learn>=1.2
+scipy
+torch

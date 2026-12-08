@@ -1,0 +1,4 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+nrel_offshore_reference_2035.csv
